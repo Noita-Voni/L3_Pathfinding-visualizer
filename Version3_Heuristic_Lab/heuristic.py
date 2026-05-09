@@ -6,6 +6,7 @@ All are admissible on a unit-cost 4-connected grid.
 """
 import math
 
+#############################################################################
 
 def manhattan(node, goal):
     """Admissible on 4-connected grids (unit cost)."""
